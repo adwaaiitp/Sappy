@@ -7,7 +7,7 @@ A from-scratch agent runtime that can read files (PDF, Excel, CSV), answer quest
 ## Quickstart
 
 ```bash
-git clone https://github.com/aswaaiitp23/Sappy.git
+git clone https://github.com/adwaaiitp/Sappy.git
 cd Sappy
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
